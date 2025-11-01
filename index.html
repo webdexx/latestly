@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <div class="user-details">
+
+    </div>
+    <button onclick="getUser()">Get User Details</button>
+
+    <div class="social-card">
+        <div class="profile-container">
+            <img src="https://randomuser.me/api/portraits/thumb/men/75.jpg" alt="" class="profile__pic">
+            <div class="acc__info">
+                <h2 class="profile__name">Aasif</h2>
+                <p class="profile__location">Jodhpur</p>
+            </div>
+
+        </div>
+        <div class="post-container">
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="" class="post">
+        </div>
+        <div class="action-buttons">
+            <div class="like-comment">
+                <img src="images/like.png" alt="" class="like">
+                <img src="images/comment.png" alt="" class="comment">
+            </div>
+            <img src="images/share.png" alt="" class="share">
+        </div>
+    </div>
+
+
+    <ul class="data-list">
+        <li>Data 1</li>
+        <li>Data 2</li>
+        <li>Data 3</li>
+        <li>Data 4</li>
+    </ul>
+
+    <script src="js/app.js"></script>
+
+    <script>
+        window.onload = function () {
+            getUser();
+        };
+    </script>
+</body>
+
+</html>
